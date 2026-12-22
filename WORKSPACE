@@ -34,10 +34,10 @@ bind(
 # 1. Determine SHA256 `wget https://github.com/envoyproxy/envoy/archive/$COMMIT.tar.gz && sha256sum $COMMIT.tar.gz`
 # 2. Update .bazelversion, envoy.bazelrc and .bazelrc if needed.
 #
-# Commit date: 2024-08-05
-ENVOY_SHA = "a2c5a079600cfbd88c896d526f44da8a6ff1769d"
+# Commit date: 2026-09-08
+ENVOY_SHA = "9bd2ded786073d115beb71d0f2ca0afc075e4f4d"
 
-ENVOY_SHA256 = "a34a051e5e6f05c77fa224c86944c6c1249acbbd46da289cda5a07a5ed50bd23"
+ENVOY_SHA256 = "b04bef8741a3797333251204a7c30a30e17dc9ffc955b51ec61a8bf7f2a3c889"
 
 ENVOY_ORG = "higress-group"
 
